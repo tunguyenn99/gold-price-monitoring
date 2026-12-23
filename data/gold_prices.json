@@ -1,51 +1,5 @@
 [
     {
-        "timestamp": "2026-07-08 15:23:43",
-        "date": "2026-07-08",
-        "entries": [
-            {
-                "brand": "SJC",
-                "buy": 145500,
-                "sell": 148500
-            },
-            {
-                "brand": "DOJI HN",
-                "buy": 145500,
-                "sell": 148500
-            },
-            {
-                "brand": "DOJI SG",
-                "buy": 145500,
-                "sell": 148500
-            },
-            {
-                "brand": "BTMH",
-                "buy": 144300,
-                "sell": 148300
-            },
-            {
-                "brand": "BTMC SJC",
-                "buy": 144300,
-                "sell": 148500
-            },
-            {
-                "brand": "Phú Qúy SJC",
-                "buy": 145000,
-                "sell": 148500
-            },
-            {
-                "brand": "PNJ TP.HCM",
-                "buy": 145200,
-                "sell": 148200
-            },
-            {
-                "brand": "PNJ Hà Nội",
-                "buy": 145200,
-                "sell": 148200
-            }
-        ]
-    },
-    {
         "timestamp": "2026-07-09 08:33:50",
         "date": "2026-07-09",
         "entries": [
@@ -18411,6 +18365,57 @@
     {
         "timestamp": "2026-12-22 16:32:12",
         "date": "2026-12-22",
+        "entries": [
+            {
+                "brand": "SJC",
+                "buy": 130500,
+                "sell": 134500
+            },
+            {
+                "brand": "DOJI HN",
+                "buy": 130500,
+                "sell": 134500
+            },
+            {
+                "brand": "DOJI SG",
+                "buy": 130500,
+                "sell": 134500
+            },
+            {
+                "brand": "BTMH",
+                "buy": 130000,
+                "sell": 134000
+            },
+            {
+                "brand": "BTMC VRTL",
+                "buy": 130000,
+                "sell": 134000
+            },
+            {
+                "brand": "BTMC SJC",
+                "buy": 130000,
+                "sell": 134500
+            },
+            {
+                "brand": "Phú Qúy SJC",
+                "buy": 130000,
+                "sell": 134500
+            },
+            {
+                "brand": "PNJ TP.HCM",
+                "buy": 124500,
+                "sell": 129000
+            },
+            {
+                "brand": "PNJ Hà Nội",
+                "buy": 124500,
+                "sell": 129000
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-12-23 06:57:07",
+        "date": "2026-12-23",
         "entries": [
             {
                 "brand": "SJC",
